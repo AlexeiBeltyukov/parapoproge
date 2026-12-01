@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796100465 source:c:\users\cc-ulkb612\downloads\praktika12\tests\practika13\main.cpp
+	<iostream>
+	<string>
+	<windows.h>
+
