@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797308274 source:c:\users\cc-ulkb612\downloads\practika15\main.cpp
+	<iostream>
+	<vector>
+	<iterator>
+	<windows.h>
+
